@@ -76,3 +76,7 @@ If you wish to compile the executable yourself:
 2. Run PyInstaller:
    ```bash
    pyinstaller --noconsole --onefile --name "ASA_Analyzer" your_script_name.py
+
+---
+
+***Developed By Alex Hartman*** [goobe.net]
